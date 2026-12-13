@@ -1,0 +1,23 @@
+# Environment & secrets
+.env
+backend/.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+backend/data/*.db
+backend/data/*.db-journal
+backend/data/*.db-wal
+
+# Frontend & Tauri
+frontend/node_modules/
+frontend/dist/
+frontend/src-tauri/target/
+frontend/src-tauri/gen/schemas/
+.vite/
+
+# OS
+.DS_Store
+Thumbs.db
